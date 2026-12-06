@@ -9,3 +9,6 @@ console.log(footer);
 const payment = "Integreted payment in website"
 console.log(payment);
 
+const upi = "Upi added in payment"
+console.log(upi);
+
