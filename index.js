@@ -6,3 +6,6 @@ console.log(login);
 
 const footer = "Footer added in our website"
 console.log(footer);
+const payment = "Integreted payment in website"
+console.log(payment);
+
