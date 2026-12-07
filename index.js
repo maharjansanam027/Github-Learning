@@ -22,3 +22,5 @@ console.log(bug);
 const hero = "Hero Section added in website"
 console.log(hero);
 
+const logo = "Logo added in website"
+console.log(logo);
