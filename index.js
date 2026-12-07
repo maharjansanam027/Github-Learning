@@ -14,3 +14,7 @@ console.log(upi);
 
 const update = "Latest Update"
 console.log(update);
+
+// From this line i am fixing the bug
+const bug = "Bug Fixed"
+console.log(bug);
