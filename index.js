@@ -12,3 +12,5 @@ console.log(payment);
 const upi = "Upi added in payment"
 console.log(upi);
 
+const update = "Latest Update"
+console.log(update);
