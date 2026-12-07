@@ -18,3 +18,7 @@ console.log(update);
 // From this line i am fixing the bug
 const bug = "Bug Fixed"
 console.log(bug);
+
+const hero = "Hero Section added in website"
+console.log(hero);
+
