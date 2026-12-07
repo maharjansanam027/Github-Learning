@@ -22,3 +22,10 @@ console.log(bug);
 const hero = "Hero Section added in website"
 console.log(hero);
 
+const logo = "Logo added in website"
+console.log(logo);
+// last practice for rebasing
+const rebase = "Simply push for one commit"
+
+const rebase1 = "Second commit for rebasing"
+console.log(rebase)
